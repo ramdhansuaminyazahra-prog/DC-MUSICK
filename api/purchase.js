@@ -1,5 +1,5 @@
-import supabase from './db-client.js';
-import { requireUser, ensureProfile } from './_auth.js';
+import supabase from '../lib/db-client.js';
+import { requireUser, ensureProfile } from '../lib/_auth.js';
 
 export default async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');

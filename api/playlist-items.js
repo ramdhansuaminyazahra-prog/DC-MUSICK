@@ -1,5 +1,5 @@
-import supabase from './db-client.js';
-import { requireUser } from './_auth.js';
+import supabase from '../lib/db-client.js';
+import { requireUser } from '../lib/_auth.js';
 
 async function assertOwner(playlistId, userId) {
   const { data: playlist, error } = await supabase.from('playlists').select('owner_id').eq('id', playlistId).maybeSingle();

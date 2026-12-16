@@ -1,5 +1,5 @@
 import crypto from 'crypto';
-import supabase from './db-client.js';
+import supabase from '../lib/db-client.js';
 
 // Dipanggil oleh Midtrans setelah status pembayaran berubah.
 // Role hanya diberikan jika signature valid dan status pembayaran berhasil.

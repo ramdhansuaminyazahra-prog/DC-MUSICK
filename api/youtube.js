@@ -1,4 +1,4 @@
-import { requireUser } from './_auth.js';
+import { requireUser } from '../lib/_auth.js';
 
 const decode = (s) => String(s || '')
   .replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"')
